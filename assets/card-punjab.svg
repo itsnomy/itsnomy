@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="158" viewBox="0 0 440 158" role="img" aria-label="punjab-weather">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="440" height="158" rx="16" fill="#0b1220"/>
+  <rect width="440" height="158" rx="16" fill="none" stroke="#1b2a44"/>
+  <rect x="0" y="14" width="3" height="130" rx="1.5" fill="url(#bar)"/>
+
+  <rect x="24" y="24" width="38" height="38" rx="10" fill="#2a2110" stroke="#4d3c15"/>
+  <text x="43" y="50" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#fcd34d">☁</text>
+
+  <text x="76" y="51" class="sans" font-size="18" font-weight="700" fill="#e6edf9">punjab-weather</text>
+  <line x1="24" y1="74" x2="416" y2="74" stroke="#16233a"/>
+
+  <text x="24" y="98" class="sans" font-size="13" fill="#93a4c0">Live weather for 37 cities of Punjab in a single</text>
+  <text x="24" y="117" class="sans" font-size="13" fill="#93a4c0">HTML file — plus a 37 KB APK, no SDK.</text>
+
+  <circle cx="29" cy="140" r="4" fill="#e34c26"/>
+  <text x="40" y="144" class="mono" font-size="11" fill="#8fa3c0">HTML · Android</text>
+  <text x="404" y="144" text-anchor="end" class="mono" font-size="11" fill="#5f7590">↗</text>
+</svg>
